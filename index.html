@@ -83,7 +83,8 @@
         <i data-lucide="x" class="w-5 h-5"></i>
       </button>
 
-      <div class="w-full aspect-video rounded-2xl bg-gradient-to-br from-amber-100/70 via-stone-200 to-teal-100/60 border-2 border-dashed border-amber-300 flex flex-col items-center justify-center p-6 text-center relative overflow-hidden mb-6 shadow-inner">
+      <img id="lightbox-photo" alt="" class="hidden w-full max-h-[55vh] rounded-2xl object-contain mb-6">
+      <div id="lightbox-photo-placeholder" class="w-full aspect-video rounded-2xl bg-gradient-to-br from-amber-100/70 via-stone-200 to-teal-100/60 border-2 border-dashed border-amber-300 flex flex-col items-center justify-center p-6 text-center relative overflow-hidden mb-6 shadow-inner">
         <i data-lucide="camera" class="w-10 h-10 text-brandNavy/50 mb-2"></i>
         <span class="text-[10px] tracking-widest uppercase font-bold text-teal-800 bg-white/80 px-2.5 py-1 rounded-full mb-2">
           PHOTO PREVIEW PLACEHOLDER
@@ -298,23 +299,7 @@
             <div class="absolute inset-0 rounded-3xl bg-gradient-to-tr from-brandYellow to-brandTeal transform rotate-3 scale-98 opacity-30 blur-sm"></div>
             
             <div class="relative rounded-3xl bg-white p-4 shadow-xl border border-stone-200/80 overflow-hidden">
-              <div class="w-full aspect-[4/5] rounded-2xl bg-gradient-to-b from-stone-100 via-amber-50/40 to-teal-50/50 border-2 border-dashed border-amber-300 flex flex-col items-center justify-center p-6 text-center relative overflow-hidden group">
-                <div class="w-20 h-20 rounded-full bg-amber-200/60 flex items-center justify-center text-amber-800 mb-4 shadow-inner">
-                  <i data-lucide="camera" class="w-8 h-8"></i>
-                </div>
-                <span class="text-xs font-mono font-bold tracking-wider text-teal-800 bg-white/90 px-3 py-1 rounded-full shadow-sm mb-2">
-                  PORTRAIT PLACEHOLDER
-                </span>
-                <h4 class="text-lg font-serif font-bold text-brandNavy">
-                  廖佑軒 個人照片預留位置
-                </h4>
-                <p class="text-xs text-stone-500 max-w-xs mt-2 leading-relaxed">
-                  自然光影 × 日系柔和氛圍 × 名間茶鄉或創客實作場景
-                </p>
-                <div class="mt-4 px-3 py-1.5 bg-amber-100/70 rounded-lg text-[11px] text-stone-600 border border-amber-200">
-                  日後替換：將此容器改為實體 &lt;img&gt; 即可完美融合
-                </div>
-              </div>
+              <img src="01/01-01.JPG" alt="廖佑軒個人照" class="block w-full aspect-[4/5] rounded-2xl object-cover">
 
               <!-- Hometown Floating Badge -->
               <div class="absolute bottom-6 right-6 bg-white/95 backdrop-blur-sm px-4 py-2 rounded-xl shadow-md border border-stone-200 flex items-center gap-2">
@@ -355,20 +340,7 @@
         <!-- Left: Lifestyle Photo Placeholder -->
         <div class="lg:col-span-5">
           <div class="relative">
-            <div class="w-full aspect-[3/4] rounded-2xl bg-gradient-to-br from-stone-100 to-amber-100/50 border-2 border-dashed border-amber-300 p-6 flex flex-col items-center justify-center text-center shadow-md">
-              <div class="p-3 bg-white rounded-full shadow-sm mb-3 text-brandTeal">
-                <i data-lucide="layers" class="w-6 h-6"></i>
-              </div>
-              <span class="text-xs font-mono text-stone-400 uppercase tracking-wider mb-1">
-                ABOUT PHOTO
-              </span>
-              <p class="font-serif font-bold text-brandNavy text-base">
-                在研究室或地方田野中的廖佑軒
-              </p>
-              <p class="text-xs text-stone-500 mt-2 max-w-xs">
-                （預留個人生活側拍，展現專注於工作或與人互動的真實神韻）
-              </p>
-            </div>
+            <img src="02/02-01.jpg" alt="廖佑軒側拍" class="block w-full aspect-[3/4] rounded-2xl object-cover">
             <div class="absolute -bottom-4 -left-4 bg-brandYellow text-brandNavy px-3 py-2 rounded-xl shadow-lg text-xs font-mono font-bold">
               #TECH_TRANSLATOR
             </div>
@@ -470,7 +442,7 @@
             <div class="mt-3.5 p-3 rounded-xl bg-amber-50/70 border border-amber-200/70 text-xs sm:text-sm text-stone-700 italic">
               💡 高強度的選手訓練，奠定了我對精密技術與結構細節的敏銳度，也讓我初次體會到專注一事的強大力量。
             </div>
-            <div onclick="openLightbox('2020 工業類技藝競賽金手獎第一名現場紀錄', '2020 金手獎第1名頒獎現場', '全國工類技藝競賽電腦機械製圖 金手獎第一名', '歷程記錄・2020', '2020')" class="mt-4 rounded-xl border border-dashed border-stone-300 bg-stone-50 p-3 flex items-center justify-between cursor-pointer hover:bg-amber-50/50 hover:border-amber-400 transition-colors">
+            <div onclick="openLightbox('2020 工業類技藝競賽金手獎第一名現場紀錄', '2020 金手獎第1名頒獎現場', '全國工類技藝競賽電腦機械製圖 金手獎第一名', '歷程記錄・2020', '2020', '', '03/03-01.JPG')" class="mt-4 rounded-xl border border-dashed border-stone-300 bg-stone-50 p-3 flex items-center justify-between cursor-pointer hover:bg-amber-50/50 hover:border-amber-400 transition-colors">
               <div class="flex items-center gap-2.5">
                 <i data-lucide="camera" class="w-4 h-4 text-stone-400"></i>
                 <span class="text-xs font-medium text-stone-600">2020 工業類技藝競賽金手獎第一名現場紀錄</span>
@@ -498,7 +470,7 @@
             <div class="mt-3.5 p-3 rounded-xl bg-amber-50/70 border border-amber-200/70 text-xs sm:text-sm text-stone-700 italic">
               💡 走出校園走入部落與偏鄉，讓我看見技術若沒有溫暖的人際連結，就只是冷冰冰的器械；真正的價值在於啟發每一個雙眼放光的孩子。
             </div>
-            <div onclick="openLightbox('2023 蕃薯球志工隊偏鄉巡迴教學活動紀錄', '偏鄉科技營隊服務現場紀錄', '創立蕃薯球志工隊：點燃偏鄉創客星火', '歷程記錄・2023', '2023')" class="mt-4 rounded-xl border border-dashed border-stone-300 bg-stone-50 p-3 flex items-center justify-between cursor-pointer hover:bg-amber-50/50 hover:border-amber-400 transition-colors">
+            <div onclick="openLightbox('2023 蕃薯球志工隊偏鄉巡迴教學活動紀錄', '偏鄉科技營隊服務現場紀錄', '創立蕃薯球志工隊：點燃偏鄉創客星火', '歷程記錄・2023', '2023', '', '03/03-02.JPG')" class="mt-4 rounded-xl border border-dashed border-stone-300 bg-stone-50 p-3 flex items-center justify-between cursor-pointer hover:bg-amber-50/50 hover:border-amber-400 transition-colors">
               <div class="flex items-center gap-2.5">
                 <i data-lucide="camera" class="w-4 h-4 text-stone-400"></i>
                 <span class="text-xs font-medium text-stone-600">2023 蕃薯球志工隊偏鄉巡迴教學活動紀錄</span>
@@ -526,7 +498,7 @@
             <div class="mt-3.5 p-3 rounded-xl bg-amber-50/70 border border-amber-200/70 text-xs sm:text-sm text-stone-700 italic">
               💡 這份榮譽屬於每一位曾一起挽起袖子走進鄉村的夥伴，也更堅定了我將技術轉譯、教育推廣視為一生志業的決心。
             </div>
-            <div onclick="openLightbox('2025 獲頒青志獎樂苗新秀獎及總統接見紀念照', '第二屆青志獎頒獎典禮現場與接見留影', '教育實踐獲肯定：榮獲青志獎與總統接見', '歷程記錄・2025', '2025')" class="mt-4 rounded-xl border border-dashed border-stone-300 bg-stone-50 p-3 flex items-center justify-between cursor-pointer hover:bg-amber-50/50 hover:border-amber-400 transition-colors">
+            <div onclick="openLightbox('2025 獲頒青志獎樂苗新秀獎及總統接見紀念照', '第二屆青志獎頒獎典禮現場與接見留影', '教育實踐獲肯定：榮獲青志獎與總統接見', '歷程記錄・2025', '2025', '', '03/03-03.jpg')" class="mt-4 rounded-xl border border-dashed border-stone-300 bg-stone-50 p-3 flex items-center justify-between cursor-pointer hover:bg-amber-50/50 hover:border-amber-400 transition-colors">
               <div class="flex items-center gap-2.5">
                 <i data-lucide="camera" class="w-4 h-4 text-stone-400"></i>
                 <span class="text-xs font-medium text-stone-600">2025 獲頒青志獎樂苗新秀獎及總統接見紀念照</span>
@@ -554,7 +526,7 @@
             <div class="mt-3.5 p-3 rounded-xl bg-amber-50/70 border border-amber-200/70 text-xs sm:text-sm text-stone-700 italic">
               💡 「域見未來」象徵在地方疆域與跨域科技的交會處，與下一個世代相遇。這不是以往團隊的更名或延續，而是嶄新的獨立探索。
             </div>
-            <div onclick="openLightbox('2026 獨立青年團隊「域見未來」啟動籌備與工作坊', '域見未來團隊成立籌備與首場跨域工作坊', '成立獨立青年團隊「域見未來」', '歷程記錄・2026', '2026')" class="mt-4 rounded-xl border border-dashed border-stone-300 bg-stone-50 p-3 flex items-center justify-between cursor-pointer hover:bg-amber-50/50 hover:border-amber-400 transition-colors">
+            <div onclick="openLightbox('2026 獨立青年團隊「域見未來」啟動籌備與工作坊', '域見未來團隊成立籌備與首場跨域工作坊', '成立獨立青年團隊「域見未來」', '歷程記錄・2026', '2026', '', '03/03-04.JPG')" class="mt-4 rounded-xl border border-dashed border-stone-300 bg-stone-50 p-3 flex items-center justify-between cursor-pointer hover:bg-amber-50/50 hover:border-amber-400 transition-colors">
               <div class="flex items-center gap-2.5">
                 <i data-lucide="camera" class="w-4 h-4 text-stone-400"></i>
                 <span class="text-xs font-medium text-stone-600">2026 獨立青年團隊「域見未來」啟動籌備與工作坊</span>
@@ -750,11 +722,8 @@
         <div class="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-stone-200/90 shadow-sm hover:shadow-md transition-all">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div class="lg:col-span-5">
-              <div onclick="openLightbox('【域見未來】團隊教具開發與實體教學工作坊封面', '全新獨立團隊域見未來之教具研發與工作坊照片', '域見未來：跨域科技與未來學習', '實踐專案封面', '2026 - 進行中')" class="w-full aspect-[16/10] rounded-2xl bg-gradient-to-br from-amber-50 to-stone-100 border-2 border-dashed border-amber-300 p-6 flex flex-col items-center justify-center text-center cursor-pointer hover:bg-amber-100/30 transition-all group">
-                <i data-lucide="camera" class="w-8 h-8 text-stone-400 group-hover:text-amber-600 transition-colors mb-2"></i>
-                <span class="text-xs font-mono font-bold text-stone-500 uppercase tracking-wider">COVER PLACEHOLDER</span>
-                <p class="text-xs font-medium text-stone-700 mt-2 max-w-xs">【域見未來】團隊教具開發與實體教學工作坊封面</p>
-                <span class="mt-3 text-[11px] text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-full border border-teal-200">點擊放大檢視</span>
+              <div onclick="openLightbox('【域見未來】團隊教具開發與實體教學工作坊封面', '全新獨立團隊域見未來之教具研發與工作坊照片', '域見未來：跨域科技與未來學習', '實踐專案封面', '2026 - 進行中', '', '04/04-01.JPG')" class="w-full rounded-2xl overflow-hidden cursor-pointer">
+                <img src="04/04-01.JPG" alt="【域見未來】團隊教具開發與實體教學工作坊封面" loading="lazy" decoding="async" class="block w-full aspect-[16/10] object-cover">
               </div>
             </div>
             <div class="lg:col-span-7 space-y-4">
@@ -798,11 +767,8 @@
         <div class="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-stone-200/90 shadow-sm hover:shadow-md transition-all">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div class="lg:col-span-5">
-              <div onclick="openLightbox('【新民DOC】執行長社區長者教學與在地培力實景封面', '執行長陪伴名間在地長者操作平板與智慧型手機', '新民數位機會中心 (DOC)', '地方實踐專案', '2026 - 進行中')" class="w-full aspect-[16/10] rounded-2xl bg-gradient-to-br from-teal-50 to-stone-100 border-2 border-dashed border-teal-300 p-6 flex flex-col items-center justify-center text-center cursor-pointer hover:bg-teal-100/30 transition-all group">
-                <i data-lucide="camera" class="w-8 h-8 text-stone-400 group-hover:text-teal-600 transition-colors mb-2"></i>
-                <span class="text-xs font-mono font-bold text-stone-500 uppercase tracking-wider">COVER PLACEHOLDER</span>
-                <p class="text-xs font-medium text-stone-700 mt-2 max-w-xs">【新民DOC】執行長社區長者教學與在地培力實景封面</p>
-                <span class="mt-3 text-[11px] text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-full border border-teal-200">點擊放大檢視</span>
+              <div onclick="openLightbox('【新民DOC】執行長社區長者教學與在地培力實景封面', '執行長陪伴名間在地長者操作平板與智慧型手機', '新民數位機會中心 (DOC)', '地方實踐專案', '2026 - 進行中', '', '04/04-02.png')" class="w-full rounded-2xl overflow-hidden cursor-pointer">
+                <img src="04/04-02.png" alt="【新民DOC】執行長社區長者教學與在地培力實景封面" loading="lazy" decoding="async" class="block w-full aspect-[16/10] object-cover">
               </div>
             </div>
             <div class="lg:col-span-7 space-y-4">
@@ -846,11 +812,8 @@
         <div class="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-stone-200/90 shadow-sm hover:shadow-md transition-all">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div class="lg:col-span-5">
-              <div onclick="openLightbox('【蕃薯球志工隊】歷年偏鄉服務大合照與實作剪影封面', '蕃薯球志工隊偏鄉巡迴服務團隊大合影與實況', '蕃薯球志工隊（過往經歷）', '志工服務里程碑', '2023 - 2025')" class="w-full aspect-[16/10] rounded-2xl bg-gradient-to-br from-sky-50 to-stone-100 border-2 border-dashed border-sky-300 p-6 flex flex-col items-center justify-center text-center cursor-pointer hover:bg-sky-100/30 transition-all group">
-                <i data-lucide="camera" class="w-8 h-8 text-stone-400 group-hover:text-sky-600 transition-colors mb-2"></i>
-                <span class="text-xs font-mono font-bold text-stone-500 uppercase tracking-wider">COVER PLACEHOLDER</span>
-                <p class="text-xs font-medium text-stone-700 mt-2 max-w-xs">【蕃薯球志工隊】歷年偏鄉服務大合照與實作剪影封面</p>
-                <span class="mt-3 text-[11px] text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-full border border-teal-200">點擊放大檢視</span>
+              <div onclick="openLightbox('【蕃薯球志工隊】歷年偏鄉服務大合照與實作剪影封面', '蕃薯球志工隊偏鄉巡迴服務團隊大合影與實況', '蕃薯球志工隊（過往經歷）', '志工服務里程碑', '2023 - 2025', '', '04/04-03.JPG')" class="w-full rounded-2xl overflow-hidden cursor-pointer">
+                <img src="04/04-03.JPG" alt="【蕃薯球志工隊】歷年偏鄉服務大合照與實作剪影封面" loading="lazy" decoding="async" class="block w-full aspect-[16/10] object-cover">
               </div>
             </div>
             <div class="lg:col-span-7 space-y-4">
@@ -983,12 +946,8 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         
         <!-- Highlight Item 1 -->
-        <div data-category="award" onclick="openLightbox('【榮譽紀錄】全國工業類學生技藝競賽 金手獎第1名頒獎現場', '經過長年無數晝夜的圖形反覆推演與三維零件繪製訓練，以極致的精度與穩定度摘下全臺榜首金手獎，並技優保送國立臺灣科技大學。', '全國工類技藝競賽電腦機械製圖 金手獎第一名', '獎項與成就', '2020')" class="hl-item bg-[#F7F6F2] rounded-2xl border border-stone-200/90 overflow-hidden cursor-pointer hover:shadow-lg hover:-translate-y-1 transition-all group flex flex-col">
-          <div class="w-full aspect-[4/3] bg-gradient-to-br from-stone-100 to-amber-100/60 border-b border-dashed border-amber-300 p-4 flex flex-col items-center justify-center text-center relative overflow-hidden group-hover:bg-amber-50/70 transition-colors">
-            <i data-lucide="camera" class="w-6 h-6 text-stone-400 group-hover:scale-110 transition-transform mb-1.5"></i>
-            <span class="text-[10px] font-mono uppercase tracking-wider text-teal-800 bg-white/80 px-2 py-0.5 rounded">獎項與成就</span>
-            <p class="text-xs font-semibold text-stone-700 mt-2 line-clamp-2 px-2">【榮譽紀錄】全國工類技藝競賽 金手獎第1名頒獎</p>
-          </div>
+        <div data-category="award" onclick="openLightbox('【榮譽紀錄】全國工業類學生技藝競賽 金手獎第1名頒獎現場', '經過長年無數晝夜的圖形反覆推演與三維零件繪製訓練，以極致的精度與穩定度摘下全臺榜首金手獎，並技優保送國立臺灣科技大學。', '全國工類技藝競賽電腦機械製圖 金手獎第一名', '獎項與成就', '2020', '', '05/05-01.JPG')" class="hl-item bg-[#F7F6F2] rounded-2xl border border-stone-200/90 overflow-hidden cursor-pointer hover:shadow-lg hover:-translate-y-1 transition-all group flex flex-col">
+          <img src="05/05-01.JPG" alt="【榮譽紀錄】全國工業類學生技藝競賽 金手獎第1名頒獎現場" loading="lazy" decoding="async" class="block w-full aspect-[4/3] object-cover">
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between text-xs text-stone-400 font-mono mb-1">
@@ -1005,12 +964,8 @@
         </div>
 
         <!-- Highlight Item 2 -->
-        <div data-category="award" onclick="openLightbox('【榮譽紀錄】第二屆青志獎頒獎典禮與總統府合影珍藏', '青年志願服務事蹟獲國家級評審肯定，親赴總統府接受總統嘉勉，為偏鄉教育推動留下振奮人心的榮耀印記。', '第二屆青志獎「樂苗新秀獎」暨總統府晉見接見', '獎項與成就', '2025')" class="hl-item bg-[#F7F6F2] rounded-2xl border border-stone-200/90 overflow-hidden cursor-pointer hover:shadow-lg hover:-translate-y-1 transition-all group flex flex-col">
-          <div class="w-full aspect-[4/3] bg-gradient-to-br from-stone-100 to-amber-100/60 border-b border-dashed border-amber-300 p-4 flex flex-col items-center justify-center text-center relative overflow-hidden group-hover:bg-amber-50/70 transition-colors">
-            <i data-lucide="camera" class="w-6 h-6 text-stone-400 group-hover:scale-110 transition-transform mb-1.5"></i>
-            <span class="text-[10px] font-mono uppercase tracking-wider text-teal-800 bg-white/80 px-2 py-0.5 rounded">獎項與成就</span>
-            <p class="text-xs font-semibold text-stone-700 mt-2 line-clamp-2 px-2">【榮譽紀錄】第二屆青志獎頒獎典禮與總統接見合影</p>
-          </div>
+        <div data-category="award" onclick="openLightbox('【榮譽紀錄】第二屆青志獎頒獎典禮與總統府合影珍藏', '青年志願服務事蹟獲國家級評審肯定，親赴總統府接受總統嘉勉，為偏鄉教育推動留下振奮人心的榮耀印記。', '第二屆青志獎「樂苗新秀獎」暨總統府晉見接見', '獎項與成就', '2025', '', '05/05-02.jpg')" class="hl-item bg-[#F7F6F2] rounded-2xl border border-stone-200/90 overflow-hidden cursor-pointer hover:shadow-lg hover:-translate-y-1 transition-all group flex flex-col">
+          <img src="05/05-02.jpg" alt="【榮譽紀錄】第二屆青志獎頒獎典禮與總統府合影珍藏" loading="lazy" decoding="async" class="block w-full aspect-[4/3] object-cover">
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between text-xs text-stone-400 font-mono mb-1">
@@ -1027,12 +982,8 @@
         </div>
 
         <!-- Highlight Item 3 -->
-        <div data-category="education" onclick="openLightbox('【教育現場】偏鄉學童親手操作切片軟體並等待3D列印成型', '把3D印表機搬到教室走廊，讓偏鄉國小學童親眼看見熔融塑料層層堆疊出自己親手繪製的立體名字吊牌。', '偏鄉孩子的第一堂 3D 列印創客實作課', '教育活動', '2024')" class="hl-item bg-[#F7F6F2] rounded-2xl border border-stone-200/90 overflow-hidden cursor-pointer hover:shadow-lg hover:-translate-y-1 transition-all group flex flex-col">
-          <div class="w-full aspect-[4/3] bg-gradient-to-br from-stone-100 to-amber-100/60 border-b border-dashed border-amber-300 p-4 flex flex-col items-center justify-center text-center relative overflow-hidden group-hover:bg-amber-50/70 transition-colors">
-            <i data-lucide="camera" class="w-6 h-6 text-stone-400 group-hover:scale-110 transition-transform mb-1.5"></i>
-            <span class="text-[10px] font-mono uppercase tracking-wider text-teal-800 bg-white/80 px-2 py-0.5 rounded">教育活動</span>
-            <p class="text-xs font-semibold text-stone-700 mt-2 line-clamp-2 px-2">【教育現場】孩子們圍繞在3D印表機前專注觀看</p>
-          </div>
+        <div data-category="education" onclick="openLightbox('【教育現場】偏鄉學童親手操作切片軟體並等待3D列印成型', '把3D印表機搬到教室走廊，讓偏鄉國小學童親眼看見熔融塑料層層堆疊出自己親手繪製的立體名字吊牌。', '偏鄉孩子的第一堂 3D 列印創客實作課', '教育活動', '2024', '', '05/05-03.jpg')" class="hl-item bg-[#F7F6F2] rounded-2xl border border-stone-200/90 overflow-hidden cursor-pointer hover:shadow-lg hover:-translate-y-1 transition-all group flex flex-col">
+          <img src="05/05-03.jpg" alt="【教育現場】偏鄉學童親手操作切片軟體並等待3D列印成型" loading="lazy" decoding="async" class="block w-full aspect-[4/3] object-cover">
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between text-xs text-stone-400 font-mono mb-1">
@@ -1184,7 +1135,7 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
         
         <!-- Note 1: 太鼓 -->
-        <div onclick="openLightbox('【太鼓紀錄】雙手揮動鼓槌揮汗專注打擊大太鼓之沉著身影', '深深著迷於日本太鼓展現的力量感與剛柔並濟。打太鼓需要極致的專注、核心穩定度，以及與身旁夥伴心跳同頻的團隊默契。在汗水淋漓的震撼節奏中，找到了日常高強度思考後的歸零與平靜。', '太鼓之聲 ｜ 節奏與魂', '生活手札・太鼓', '專注力 × 身體共鳴 × 團隊默契')" class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200 cursor-pointer flex flex-col justify-between group transform -rotate-1 hover:rotate-0">
+        <div onclick="openLightbox('【太鼓紀錄】雙手揮動鼓槌揮汗專注打擊大太鼓之沉著身影', '深深著迷於日本太鼓展現的力量感與剛柔並濟。打太鼓需要極致的專注、核心穩定度，以及與身旁夥伴心跳同頻的團隊默契。在汗水淋漓的震撼節奏中，找到了日常高強度思考後的歸零與平靜。', '太鼓之聲 ｜ 節奏與魂', '生活手札・太鼓', '專注力 × 身體共鳴 × 團隊默契', '', '06/06-01.JPG')" class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200 cursor-pointer flex flex-col justify-between group transform -rotate-1 hover:rotate-0">
           <div>
             <div class="flex items-center justify-between mb-3">
               <span class="text-xs font-mono tracking-widest text-brandTeal font-bold">TAIKO DRUMMING</span>
@@ -1196,11 +1147,7 @@
             <div class="my-3 pl-3 border-l-2 border-brandYellow text-xs sm:text-sm text-stone-600 italic">
               「每一聲鼓鳴，都是身體、意念與同伴呼吸的合一。」
             </div>
-            <div class="w-full aspect-[16/11] rounded-2xl bg-gradient-to-br from-amber-50/70 via-stone-100 to-teal-50/50 border border-dashed border-amber-300 p-4 flex flex-col items-center justify-center text-center my-4 group-hover:bg-amber-100/40 transition-colors">
-              <i data-lucide="camera" class="w-6 h-6 text-stone-400 group-hover:text-amber-700 transition-colors mb-1"></i>
-              <span class="text-[10px] font-mono text-stone-400 uppercase">LIFE PHOTO PLACEHOLDER</span>
-              <p class="text-xs text-stone-700 font-medium mt-1">【太鼓紀錄】雙手揮動鼓槌專注打擊身影</p>
-            </div>
+            <img src="06/06-01.JPG" alt="【太鼓紀錄】雙手揮動鼓槌揮汗專注打擊大太鼓之沉著身影" loading="lazy" decoding="async" class="block w-full aspect-[16/11] object-cover rounded-2xl my-4">
             <p class="text-xs sm:text-sm text-stone-700 leading-relaxed font-sans">
               深深著迷於日本太鼓展現的力量感與剛柔並濟。打太鼓需要極致的專注、核心穩定度，以及與身旁夥伴心跳同頻的團隊默契。在震撼節奏中，找到了高強度思考後的歸零。
             </p>
@@ -1213,7 +1160,7 @@
         </div>
 
         <!-- Note 2: 攝影 -->
-        <div onclick="openLightbox('【攝影作品】名間斜陽光斑散落茶葉與巷弄老磚牆的光影速寫', '喜歡隨身攜帶相機，捕捉午後斜陽穿透林梢的柔光、名間茶園起伏的坡面，以及在活動現場孩子們不假思索的純真笑容。攝影對我而言不是器材技術的比拚，而是一種溫柔凝視世界的練習。', '鏡頭裡的日常溫度 ｜ 光影採集', '生活手札・攝影', '街頭速寫 × 底片光感 × 人像溫度')" class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200 cursor-pointer flex flex-col justify-between group transform rotate-1 hover:rotate-0">
+        <div onclick="openLightbox('【攝影作品】名間斜陽光斑散落茶葉與巷弄老磚牆的光影速寫', '喜歡隨身攜帶相機，捕捉午後斜陽穿透林梢的柔光、名間茶園起伏的坡面，以及在活動現場孩子們不假思索的純真笑容。攝影對我而言不是器材技術的比拚，而是一種溫柔凝視世界的練習。', '鏡頭裡的日常溫度 ｜ 光影採集', '生活手札・攝影', '街頭速寫 × 底片光感 × 人像溫度', '', '06/06-02.JPG')" class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200 cursor-pointer flex flex-col justify-between group transform rotate-1 hover:rotate-0">
           <div>
             <div class="flex items-center justify-between mb-3">
               <span class="text-xs font-mono tracking-widest text-brandTeal font-bold">PHOTOGRAPHY</span>
@@ -1225,11 +1172,7 @@
             <div class="my-3 pl-3 border-l-2 border-brandYellow text-xs sm:text-sm text-stone-600 italic">
               「透過觀景窗，重新看見那些被時間遺忘的微小光芒。」
             </div>
-            <div class="w-full aspect-[16/11] rounded-2xl bg-gradient-to-br from-amber-50/70 via-stone-100 to-teal-50/50 border border-dashed border-amber-300 p-4 flex flex-col items-center justify-center text-center my-4 group-hover:bg-amber-100/40 transition-colors">
-              <i data-lucide="camera" class="w-6 h-6 text-stone-400 group-hover:text-amber-700 transition-colors mb-1"></i>
-              <span class="text-[10px] font-mono text-stone-400 uppercase">LIFE PHOTO PLACEHOLDER</span>
-              <p class="text-xs text-stone-700 font-medium mt-1">【攝影作品】名間斜陽散落茶園的光影速寫</p>
-            </div>
+            <img src="06/06-02.JPG" alt="【攝影作品】名間斜陽光斑散落茶葉與巷弄老磚牆的光影速寫" loading="lazy" decoding="async" class="block w-full aspect-[16/11] object-cover rounded-2xl my-4">
             <p class="text-xs sm:text-sm text-stone-700 leading-relaxed font-sans">
               喜歡隨身攜帶相機，捕捉午後斜陽穿透林梢的柔光、名間茶園起伏的坡面，以及孩子們不假思索的純真笑容。攝影對我而言，是一種溫柔凝視世界的練習。
             </p>
@@ -1242,7 +1185,7 @@
         </div>
 
         <!-- Note 3: 烘焙與料理 -->
-        <div onclick="openLightbox('【料理手作】剛出爐金黃脆皮歐式麵包與手沖咖啡工作台', '做料理和搞工程有著驚人的相似性：溫度、時間、比例與化學變化的精準掌握。在揉捏麵糰與等待麵包緩緩膨起的時光中，體會到耐心帶來的甘甜，並在將點心分送給朋友時獲得純粹快樂。', '烘焙與廚房實驗 ｜ 溫度與發酵', '生活手札・料理', '酸種手揉 × 烤箱溫度 × 分享滋味')" class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200 cursor-pointer flex flex-col justify-between group transform -rotate-2 hover:rotate-0">
+        <div onclick="openLightbox('【料理手作】剛出爐金黃脆皮歐式麵包與手沖咖啡工作台', '做料理和搞工程有著驚人的相似性：溫度、時間、比例與化學變化的精準掌握。在揉捏麵糰與等待麵包緩緩膨起的時光中，體會到耐心帶來的甘甜，並在將點心分送給朋友時獲得純粹快樂。', '烘焙與廚房實驗 ｜ 溫度與發酵', '生活手札・料理', '酸種手揉 × 烤箱溫度 × 分享滋味', '', '06/06-03.jpg')" class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200 cursor-pointer flex flex-col justify-between group transform -rotate-2 hover:rotate-0">
           <div>
             <div class="flex items-center justify-between mb-3">
               <span class="text-xs font-mono tracking-widest text-brandTeal font-bold">BAKING & CUISINE</span>
@@ -1254,11 +1197,7 @@
             <div class="my-3 pl-3 border-l-2 border-brandYellow text-xs sm:text-sm text-stone-600 italic">
               「享受從秤量每一克粉末到出爐香氣四溢的魔法過程。」
             </div>
-            <div class="w-full aspect-[16/11] rounded-2xl bg-gradient-to-br from-amber-50/70 via-stone-100 to-teal-50/50 border border-dashed border-amber-300 p-4 flex flex-col items-center justify-center text-center my-4 group-hover:bg-amber-100/40 transition-colors">
-              <i data-lucide="camera" class="w-6 h-6 text-stone-400 group-hover:text-amber-700 transition-colors mb-1"></i>
-              <span class="text-[10px] font-mono text-stone-400 uppercase">LIFE PHOTO PLACEHOLDER</span>
-              <p class="text-xs text-stone-700 font-medium mt-1">【料理手作】剛出爐脆皮歐式麵包與咖啡台</p>
-            </div>
+            <img src="06/06-03.jpg" alt="【料理手作】剛出爐金黃脆皮歐式麵包與手沖咖啡工作台" loading="lazy" decoding="async" class="block w-full aspect-[16/11] object-cover rounded-2xl my-4">
             <p class="text-xs sm:text-sm text-stone-700 leading-relaxed font-sans">
               做料理和搞工程有著驚人的相似性：溫度、時間、比例與化學變化的精準掌握。在揉捏麵糰與等待發酵的時光中，體會耐心帶來的甘甜與分享的純粹快樂。
             </p>
@@ -1271,7 +1210,7 @@
         </div>
 
         <!-- Note 4: 音樂 -->
-        <div onclick="openLightbox('【音樂習練】書房窗邊擺放的小提琴木質紋理與中國笛樂譜', '涉獵小提琴的優雅細膩，也接觸中國笛的清脆透亮。不同的樂器代表著完全不同的表達邏輯，就像在技術領域學習不同的程式語言與工程結構，透過音符的起承轉合，讓心靈保有柔軟與敏銳。', '樂音的對話 ｜ 旋律感知', '生活手札・音樂', '小提琴 × 中國笛 × 音律對話')" class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200 cursor-pointer flex flex-col justify-between group transform rotate-2 hover:rotate-0">
+        <div onclick="openLightbox('【音樂習練】書房窗邊擺放的小提琴木質紋理與中國笛樂譜', '涉獵小提琴的優雅細膩，也接觸中國笛的清脆透亮。不同的樂器代表著完全不同的表達邏輯，就像在技術領域學習不同的程式語言與工程結構，透過音符的起承轉合，讓心靈保有柔軟與敏銳。', '樂音的對話 ｜ 旋律感知', '生活手札・音樂', '小提琴 × 中國笛 × 音律對話', '', '06/06-04.JPG')" class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200 cursor-pointer flex flex-col justify-between group transform rotate-2 hover:rotate-0">
           <div>
             <div class="flex items-center justify-between mb-3">
               <span class="text-xs font-mono tracking-widest text-brandTeal font-bold">STRINGS & FLUTE</span>
@@ -1283,11 +1222,7 @@
             <div class="my-3 pl-3 border-l-2 border-brandYellow text-xs sm:text-sm text-stone-600 italic">
               「琴弓劃過琴弦、氣流吹響竹管，那是不同思維的流動。」
             </div>
-            <div class="w-full aspect-[16/11] rounded-2xl bg-gradient-to-br from-amber-50/70 via-stone-100 to-teal-50/50 border border-dashed border-amber-300 p-4 flex flex-col items-center justify-center text-center my-4 group-hover:bg-amber-100/40 transition-colors">
-              <i data-lucide="camera" class="w-6 h-6 text-stone-400 group-hover:text-amber-700 transition-colors mb-1"></i>
-              <span class="text-[10px] font-mono text-stone-400 uppercase">LIFE PHOTO PLACEHOLDER</span>
-              <p class="text-xs text-stone-700 font-medium mt-1">【音樂習練】窗邊擺放的小提琴與中國笛樂譜</p>
-            </div>
+            <img src="06/06-04.JPG" alt="【音樂習練】書房窗邊擺放的小提琴木質紋理與中國笛樂譜" loading="lazy" decoding="async" class="block w-full aspect-[16/11] object-cover rounded-2xl my-4">
             <p class="text-xs sm:text-sm text-stone-700 leading-relaxed font-sans">
               涉獵小提琴的細膩，也接觸中國笛的清透。不同樂器有如不同思維系統，透過音符的起承轉合，讓工程師的嚴謹思維中，保有柔軟與對世界的敏銳。
             </p>
@@ -1300,7 +1235,7 @@
         </div>
 
         <!-- Note 5: 創作與手作 -->
-        <div onclick="openLightbox('【手作工坊】工具整齊掛在洞洞板前之個人造物工作桌全景', '工作是創客教育，休閒時依然熱愛動手造物。喜歡在工作桌上堆滿雷雕木片、自製皮件、3D列印客製零件，享受雙手沾滿木屑或焊錫香氣的午後。對物質結構的觸摸，是我連結現實世界最踏實的途徑。', '手作與造物痴迷 ｜ 動手做', '生活手札・手作', '3D列印打磨 × 原型實驗 × 工具愛好')" class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200 cursor-pointer flex flex-col justify-between group transform -rotate-1 hover:rotate-0">
+        <div onclick="openLightbox('【手作工坊】工具整齊掛在洞洞板前之個人造物工作桌全景', '工作是創客教育，休閒時依然熱愛動手造物。喜歡在工作桌上堆滿雷雕木片、自製皮件、3D列印客製零件，享受雙手沾滿木屑或焊錫香氣的午後。對物質結構的觸摸，是我連結現實世界最踏實的途徑。', '手作與造物痴迷 ｜ 動手做', '生活手札・手作', '3D列印打磨 × 原型實驗 × 工具愛好', '', '06/06-05.JPG')" class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200 cursor-pointer flex flex-col justify-between group transform -rotate-1 hover:rotate-0">
           <div>
             <div class="flex items-center justify-between mb-3">
               <span class="text-xs font-mono tracking-widest text-brandTeal font-bold">DIGITAL CRAFTING</span>
@@ -1312,11 +1247,7 @@
             <div class="my-3 pl-3 border-l-2 border-brandYellow text-xs sm:text-sm text-stone-600 italic">
               「只要能想像出來的形狀，就值得親手把它做出來。」
             </div>
-            <div class="w-full aspect-[16/11] rounded-2xl bg-gradient-to-br from-amber-50/70 via-stone-100 to-teal-50/50 border border-dashed border-amber-300 p-4 flex flex-col items-center justify-center text-center my-4 group-hover:bg-amber-100/40 transition-colors">
-              <i data-lucide="camera" class="w-6 h-6 text-stone-400 group-hover:text-amber-700 transition-colors mb-1"></i>
-              <span class="text-[10px] font-mono text-stone-400 uppercase">LIFE PHOTO PLACEHOLDER</span>
-              <p class="text-xs text-stone-700 font-medium mt-1">【手作工坊】工具洞洞板前之造物工作桌</p>
-            </div>
+            <img src="06/06-05.JPG" alt="【手作工坊】工具整齊掛在洞洞板前之個人造物工作桌全景" loading="lazy" decoding="async" class="block w-full aspect-[16/11] object-cover rounded-2xl my-4">
             <p class="text-xs sm:text-sm text-stone-700 leading-relaxed font-sans">
               工作是創客教育，休閒時依然熱愛造物。享受桌上堆滿雷雕木片、皮革、3D列印客製零件的午後。對物質結構的觸摸，是我連結世界最踏實的方式。
             </p>
@@ -1582,7 +1513,19 @@
     }
 
     // Lightbox modal controls
-    function openLightbox(placeholderText, desc, title, badge, date, tagsStr = "") {
+    function openLightbox(placeholderText, desc, title, badge, date, tagsStr = "", photoPath = "") {
+      const photo = document.getElementById('lightbox-photo');
+      const placeholder = document.getElementById('lightbox-photo-placeholder');
+      photo.classList.toggle('hidden', !photoPath);
+      placeholder.style.display = photoPath ? 'none' : '';
+      if (photoPath) {
+        photo.alt = placeholderText;
+        photo.src = photoPath;
+      } else {
+        photo.removeAttribute('src');
+        photo.alt = '';
+      }
+
       document.getElementById('lightbox-placeholder-text').textContent = placeholderText;
       document.getElementById('lightbox-title').textContent = title;
       document.getElementById('lightbox-desc').textContent = desc;
